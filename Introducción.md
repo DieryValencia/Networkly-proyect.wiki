@@ -17,7 +17,7 @@ Este documento está dirigido a desarrolladores de software, diseñadores de UX/
 
 ### Requerimientos Funcionales:
 
-RQ001 Registro de usuario.
+RQ001 Registro de usuario. /n
 RQ002 Registro de empresa
 RQ003 cuentas de redes sociales (Facebook, LinkedIn) para registrarse (opcional). 
 RQ004 Iniciar sección a usuarios ya registrados.
