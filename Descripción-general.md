@@ -22,8 +22,8 @@ La aplicación funcionará en un entorno web accesible desde navegadores actuale
 
 ## Restricciones de Diseño
 
-* Lenguaje de Backend: Python.
-* Framework de Frontend: Django.
+* Lenguaje de Backend: Django, Python.
+* Framework de Frontend: Python, HTML5, CSS3
 * Normativas de Seguridad: Cumplimiento con regulaciones como el RGPD.
 
 # 2.6 Documentación del usuario
