@@ -31,7 +31,7 @@ NetWorkly empleará protocolos de comunicación optimizados para garantizar una 
 Se establecerán canales seguros para la transmisión de datos entre el hardware y el software, especialmente en las conexiones en tiempo real, como mensajes instantáneos y videollamadas.
 Con esta estructura, NetWorkly asegura una interacción fluida entre los usuarios y sus dispositivos, ofreciendo una experiencia de acceso rápido y sin interrupciones desde múltiples plataformas.
 
-3.3 Interfaces de software
+# 3.3 Interfaces de software
 
 NetWorkly se integrará con múltiples componentes de software para garantizar una experiencia rica y robusta a los usuarios. El diseño se centrará en la eficiencia, escalabilidad y seguridad de las interacciones entre los diferentes módulos del sistema.
 
