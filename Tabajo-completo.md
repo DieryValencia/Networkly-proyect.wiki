@@ -1,15 +1,15 @@
-Networking 
+# Networking 
 
 
 
 
 
-Yeraldin Araujo Urbano
-Diery valencia
+### Yeraldin Araujo Urbano
+### Diery valencia
 
 
 
-Miguel Ángel Tobar 
+### Miguel Ángel Tobar 
 
 
 
@@ -24,21 +24,24 @@ Facultad De Ingeniería
 Programa Ingeniería De Software
 Pasto Nariño
 2024
-⦁	1. Introducción 
-⦁	
+
+
+
+# 	1. Introducción 
+
+	
 1.1 Propósito
-El propósito de este proyecto es desarrollar una aplicación móvil y web que funcione como una red profesional. Una plataforma que permitirá a los usuarios crear perfiles profesionales, conectar con otros profesionales, buscar oportunidades laborales, y compartir contenido relevante para sus carreras. La aplicación estará diseñada para facilitar el Networking y el desarrollo profesional en diversas industrias.
-⦁	
+El propósito de este proyecto es desarrollar una aplicación móvil y web que funcione como una red profesional. Una plataforma que permitirá a los usuarios crear perfiles profesionales, conectar con otros profesionales, buscar oportunidades laborales, y compartir contenido relevante para sus carreras. La aplicación estará diseñada para facilitar el Networking y el desarrollo profesional en diversas industrias.	
 
 1.2 Convenciones de documentos 
 Este documento sigue las convenciones estándar de documentación técnica, incluyendo el uso de encabezados numerados para secciones y subsecciones, listas con viñetas para puntos clave, y referencias formateadas según las normas APA. Se utilizará un lenguaje claro y conciso para asegurar la comprensión de todos los lectores.
-⦁	
-⦁	
+	
 1.3 Publico al que va dirigido y sugerencias de lectura
 Este documento está dirigido a desarrolladores de software, diseñadores de UX/UI, gerentes de proyecto, y otros stakeholders involucrados en el desarrollo de la aplicación. Se recomienda leer este documento en su totalidad para obtener una comprensión completa del proyecto. Los desarrolladores deben prestar especial atención a las secciones técnicas, mientras que los gerentes de proyecto pueden centrarse en las secciones de alcance y propósito.
 
 ⦁	1.4 Alcance del producto
-⦁	Requerimientos Funcionales:
+
+## Requerimientos Funcionales:
 RQ001 Registro de usuario.
 RQ002 Registro de empresa
 RQ003 cuentas de redes sociales (Facebook, LinkedIn) para registrarse (opcional). 
@@ -80,7 +83,7 @@ RQ0040 Integración con otras plataformas (Facebook, LinkedIn, Instagram)
 RQ0041 Integrar la plataforma con servicios de terceros para importación de datos, como portafolios de trabajo y certificaciones profesionales (Facebook, LinkedIn, Instagram). Duda(La nube )
 RQ0042 Implementar opciones para compartir perfiles y contenido en otras redes sociales (Facebook, LinkedIn, Instagram)
 
-⦁	Requerimientos No Funcionales
+## 	Requerimientos No Funcionales
 RENQF001 Proteger software con accesos seguros, encriptación de claves y privacidad. Implementar autenticación segura, encriptar datos sensibles, proteger contra accesos no autorizados y ataques comunes. Seguridad
 RENQF002 El sistema debe manejar múltiples solicitudes simultáneas sin degradación del rendimiento, con tiempos de respuesta rápidos y notificaciones en tiempo real. Rendimiento
 RENQF003 Escalabilidad horizontal para usuarios y solicitudes con servicios en la nube, ofertas y postulaciones, mensajes, conexiones, publicaciones y búsquedas. Escalabilidad
@@ -91,7 +94,7 @@ La interfaz para crear y editar perfiles debe ser intuitiva y fácil de usar. Pe
 RENQF007 Asegurar que el sistema cumpla con los estándares de accesibilidad para usuarios con discapacidades. Accesibilidad
 RENQF008 El sistema debe ser fácil de actualizar y mantener, permitiendo la corrección de errores y la implementación de nuevas funcionalidades sin afectar negativamente a los usuarios. Mantenibilidad
 
-⦁	1.5 Referencias
+## 	1.5 Referencias
 
 LinkedIn. (2023). LinkedIn: Professional Network. Recuperado de https://www.linkedin.com
 Smith, J. (2022). Developing Professional Networking Apps. Tech Publishing.
@@ -99,22 +102,24 @@ Asociación de Desarrolladores de Software. (2021). Guía de Buenas Prácticas e
 
 
 
-⦁	2. Descripción general
+## 	2. Descripción general
 
 ⦁	2.1 Perspectiva del producto
 Este producto, denominado Desarrollo de una Plataforma de Redes Profesionales, es un nuevo sistema autónomo diseñado para facilitar la creación y gestión de redes profesionales, permitiendo a los usuarios conectar con otros profesionales, buscar oportunidades de empleo y desarrollar su carrera laboral. El proyecto no es una continuación ni un reemplazo de productos existentes, sino que responde a la necesidad de crear una plataforma específica que compita en el espacio de redes profesionales, similar a LinkedIn, pero con características adaptadas a las necesidades mundiales.
 
 
-⦁	2.2 Funciones del product
+## 	2.2 Funciones del product
 
- 
-
-⦁	2.3 Clases de usuarios y características
-
- 
+![image](https://github.com/user-attachments/assets/b0a50450-0f11-4217-9e9e-371f0c05bef2)
 
 
-⦁	2.4 Entorno operativo
+## 	2.3 Clases de usuarios y características
+
+![image](https://github.com/user-attachments/assets/8ad9d914-4b9c-49a4-aef9-8ff83ad9e078)
+
+
+
+## 	2.4 Entorno operativo
 La aplicación funcionará en un entorno web accesible desde navegadores actuales. Los detalles específicos son:
 
 Plataformas de hardware: Compatible con computadoras de escritorio y laptops.
@@ -122,29 +127,28 @@ Sistemas operativos: Soportará Windows, macOS y Linux.
 Navegadores compatibles: Google Chrome, Mozilla Firefox, Microsoft Edge.
 
 
-
-⦁	2.5 Restricciones de diseño e implementación
+## 	2.5 Restricciones de diseño e implementación
 ⦁	Lenguaje de Backend: Django, Python.
 ⦁	Framework de Frontend: Python, HTML5, CSS3
 ⦁	Normativas de Seguridad: Cumplimiento con regulaciones como el RGPD.
 
 
-⦁	2.6 Documentación del usuario
+## 	2.6 Documentación del usuario
 La aplicación está diseñada para ser intuitiva, facilitando la experiencia del usuario en cada paso. A lo largo de la navegación, los usuarios encontrarán instrucciones claras y guías en pantalla que indicarán qué hacer en cada etapa del proceso. Estas guías ayudarán a los usuarios a completar sus acciones de manera rápida y eficiente, sin necesidad de conocimientos técnicos avanzados.
 
 Soporte y Ayuda:
 En caso de necesitar asistencia, la sección de "Ayuda" proporcionará respuestas a las preguntas más frecuentes y orientación sobre cómo utilizar las diferentes funcionalidades.
 
-⦁	2.7 Supuestos y dependencias
+## 	2.7 Supuestos y dependencias
 Acceso a Internet: Se asume que los usuarios tendrán acceso constante y estable. Uso de Dispositivos Modernos: Los usuarios utilizarán computadoras y navegadores actualizados.
 
 Dependencias
 Servicios de Terceros: Integración con APIs externas para funcionalidades adicionales.
 
-⦁	
-⦁	3.Requisitos de interfaz externa
+	
+# 	3.Requisitos de interfaz externa
 
-⦁	3.1 Interfaces de usuario
+## 	3.1 Interfaces de usuario
 La interfaz de usuario de NetWorkly está diseñada para ser accesible y fácil de usar, aplicando los principios de diseño moderno y adaptativo. La estructura está optimizada para asegurar que los usuarios puedan navegar sin esfuerzo, independientemente de su nivel de experiencia.
 Pantallas Principales: Todas las pantallas de la plataforma contarán con botones consistentes como "Guardar", "Cancelar", "Editar" y "Ayuda", que estarán ubicados en zonas estratégicas para garantizar una navegación fluida y sin complicaciones.
 Diseño de Pantallas: Las pantallas seguirán un diseño unificado que incluye una paleta de colores coherente, tipografías legibles y tamaños de botones adecuados para mejorar la experiencia visual. Esto asegura una presentación uniforme en todas las secciones de NetWorkly.
@@ -154,7 +158,7 @@ Mensajes de Error: Los mensajes de error serán claros y se mostrarán en ventan
  
 
 
-⦁	3.2 Interfaces de hardware
+## 	3.2 Interfaces de hardware
 NetWorkly es compatible con una amplia gama de dispositivos, brindando a los usuarios la capacidad de acceder a la plataforma desde cualquier lugar, garantizando flexibilidad y conectividad.
 
 Dispositivos soportados: Móviles: NetWorkly está disponible para dispositivos móviles que utilizan iOS y Android, lo que asegura acceso móvil tanto para usuarios de Apple como de Android.
@@ -165,7 +169,7 @@ Interacción con Hardware: La comunicación entre el software NetWorkly y los di
 
 Protocolos de Comunicación: NetWorkly empleará protocolos de comunicación optimizados para garantizar una integración eficiente con el hardware, minimizando la latencia y maximizando el rendimiento. Se establecerán canales seguros para la transmisión de datos entre el hardware y el software, especialmente en las conexiones en tiempo real, como mensajes instantáneos y videollamadas. Con esta estructura, NetWorkly asegura una interacción fluida entre los usuarios y sus dispositivos, ofreciendo una experiencia de acceso rápido y sin interrupciones desde múltiples plataformas.
 
-⦁	3.3 Interfaces de software
+## 	3.3 Interfaces de software
 NetWorkly se integrará con múltiples componentes de software para garantizar una experiencia rica y robusta a los usuarios. El diseño se centrará en la eficiencia, escalabilidad y seguridad de las interacciones entre los diferentes módulos del sistema.
 
 Tecnologías utilizadas: Backend: La plataforma se desarrollará utilizando Django y Python como entorno de ejecución para el backend, aprovechando su capacidad para gestionar múltiples conexiones concurrentes de manera eficiente.
@@ -178,7 +182,7 @@ APIs de Comunicación: También se implementarán integraciones con APIs para la
 
 Intercambio de datos: Los datos que se intercambiarán entre los componentes de software incluyen: Información de usuarios: Datos personales, preferencias, historial de interacciones. Interacciones en la red: Solicitudes de conexión, mensajes, publicaciones.
 
-⦁	3.4 Interfaces de comunicaciones
+## 	3.4 Interfaces de comunicaciones
 NetWorkly garantiza comunicaciones seguras y eficientes.
 
 Protocolos de Comunicación: Se utiliza HTTPS con TLS para proteger los datos en tránsito entre clientes y servidores.
@@ -201,21 +205,25 @@ Transferencia de Datos: La sincronización se realiza en tiempo real mediante We
 
 
 
-⦁	4. Características del Sistema
-⦁	4.1 Historias de usuario 
-Identificador	HU001
+# 	4. Características del Sistema
+
+## 	4.1 Historias de usuario 
+
+### Identificador	HU001
 Nombre	Registro de usuario 
 Descripción	El requerimiento de registros de usuario implica la creación de un sistema que permita a los usuarios registrarse en una plataforma. Este sistema debe incluir campos básicos como nombre, correo electrónico, contraseña, y cualquier otra información relevante según las necesidades del proyecto.
 Propósito	El propósito de este requerimiento es permitir que los usuarios creen cuentas personales en la plataforma, lo que les permitirá acceder a funcionalidades exclusivas, personalizar su experiencia y mantener un historial de sus actividades. Además, facilita la gestión de usuarios para los administradores del sistema.
-Criterios de aceptación 	⦁	Formulario de Registro: El formulario debe incluir campos obligatorios como nombre, correo electrónico y contraseña.
-⦁	Validación de Datos: El sistema debe validar que el correo electrónico tenga un formato correcto y que la contraseña cumpla con los requisitos de seguridad (por ejemplo, longitud mínima, inclusión de caracteres especiales).
-⦁	Confirmación de Registro: Después de completar el registro, el usuario debe recibir un correo electrónico de confirmación.
-⦁	Inicio de Sesión: Los usuarios registrados deben poder iniciar sesión con su correo electrónico y contraseña.
-⦁	Gestión de Errores: El sistema debe proporcionar mensajes de error claros y específicos si el registro falla (por ejemplo, si el correo electrónico ya está en uso).
-⦁	Seguridad: Los datos de los usuarios deben ser almacenados de manera segura, cumpliendo con las normativas de protección de datos.
-mockups	
 
-Identificador	HU002
+## Criterios de aceptación 
+* Formulario de Registro: El formulario debe incluir campos obligatorios como nombre, correo electrónico y contraseña.
+* Validación de Datos: El sistema debe validar que el correo electrónico tenga un formato correcto y que la contraseña cumpla con los requisitos de seguridad (por ejemplo, longitud mínima, inclusión de caracteres especiales).
+* Confirmación de Registro: Después de completar el registro, el usuario debe recibir un correo electrónico de confirmación.
+* Inicio de Sesión: Los usuarios registrados deben poder iniciar sesión con su correo electrónico y contraseña.
+* Gestión de Errores: El sistema debe proporcionar mensajes de error claros y específicos si el registro falla (por ejemplo, si el correo electrónico ya está en uso).
+* Seguridad: Los datos de los usuarios deben ser almacenados de manera segura, cumpliendo con las normativas de protección de datos.
+* mockups	
+
+##  Identificador	HU002
 NOMBRE 	REGISTRO DE EMPRESA
 Descripción
 	El requerimiento de registros de empresa implica la creación de un sistema que permita a las empresas registrarse en una plataforma. Este sistema debe incluir campos esenciales como nombre de la empresa, dirección, número de identificación fiscal, correo electrónico de contacto, y cualquier otra información relevante según las necesidades del proyecto.
@@ -231,7 +239,7 @@ Criterios de Aceptación
 Seguridad⦁	: Los datos de las empresas deben ser almacenados de manera segura, cumpliendo con las normativas de protección de datos.
 	
 
-IDENTIFICADOR	HU004
+## IDENTIFICADOR	HU004
 NOMBRE	Iniciar sección a usuarios ya registrados
 Descripción
 	El requerimiento de iniciar sesión permite a los usuarios que ya se han registrado en la plataforma acceder a sus cuentas mediante la autenticación de sus credenciales (correo electrónico y contraseña).
@@ -245,7 +253,7 @@ Criterios de Aceptación	⦁	Formulario de Inicio de Sesión: El formulario debe
 ⦁	Sesión Activa: Una vez autenticado, el usuario debe permanecer conectado hasta que decida cerrar sesión o hasta que la sesión expire por inactividad.
 	
 
-IDENTIFICADOR	HU005
+## IDENTIFICADOR	HU005
 Nombre	Recuperación de contraseña.
 Descripción
 	El requerimiento de recuperación de contraseña permite a los usuarios restablecer su contraseña en caso de que la hayan olvidado. Este proceso generalmente implica la verificación de la identidad del usuario a través de su correo electrónico registrado.
@@ -262,7 +270,7 @@ Criterios de Aceptación
 Seguridad⦁	: Todos los datos y enlaces deben ser transmitidos y almacenados de manera segura, utilizando técnicas de cifrado adecuadas
 	
 
-Identificador	HU006
+## Identificador	HU006
 Nombre	Crear perfil de usuario profesional que incluya información personal.
 Descripción
 	El requerimiento de crear un perfil de usuario profesional implica la implementación de un sistema que permita a los usuarios registrar y gestionar un perfil profesional en la plataforma. Este perfil debe incluir información personal relevante como nombre, dirección, experiencia laboral, habilidades, y cualquier otra información que sea pertinente para el contexto profesional.
@@ -277,7 +285,7 @@ Criterios de Aceptación
 Interfaz de Usuario⦁	: La interfaz debe ser intuitiva y fácil de usar, permitiendo a los usuarios navegar y actualizar su perfil sin dificultades
 	
 
-Identificador	Hu007
+## Identificador	Hu007
 Nombre 	Editar perfil.
 Descripción
 	El requerimiento de editar perfil permite a los usuarios modificar la información de su perfil personal o profesional en la plataforma. Esto incluye actualizar datos como nombre, dirección, experiencia laboral, habilidades, foto de perfil, y cualquier otra información relevante.
@@ -292,7 +300,7 @@ Criterios de Aceptación
 Interfaz de Usuario⦁	: La interfaz debe ser intuitiva y fácil de usar, permitiendo a los usuarios editar su perfil sin dificultades
 	
 
-Identificador	HU008
+## Identificador	HU008
 Nombre	Permitir cargue de una foto de perfil.
 Descripción
 	El requerimiento de permitir el cargue de una foto de perfil implica la implementación de una funcionalidad que permita a los usuarios subir una imagen que se utilizará como su foto de perfil en la plataforma. Esta imagen debe ser visible en su perfil y en otras áreas relevantes de la plataforma.
@@ -309,7 +317,7 @@ Criterios de Aceptación
 Interfaz de Usuario⦁	: La interfaz debe ser intuitiva y fácil de usar, permitiendo a los usuarios subir y cambiar su foto de perfil sin dificultades.
 	
 
-Identificador	HU009
+## Identificador	HU009
 Nombre	Permite hacer un banner personalizado.
 Descripción
 	El requerimiento de permitir la creación de un banner personalizado implica la implementación de una funcionalidad que permita a los usuarios diseñar y subir banners personalizados en la plataforma. Estos banners pueden ser utilizados para promociones, anuncios o personalización de perfiles.
@@ -326,7 +334,7 @@ Interfaz de Usuario⦁	: La interfaz debe ser intuitiva y fácil de usar, permit
 	
 
 
-Identificador	HU017
+##  Identificador	HU017
 Nombre	Permite hacer Publicaciones.
 Descripción
 	El requerimiento de permitir hacer publicaciones implica la implementación de una funcionalidad que permita a los usuarios crear y compartir contenido en la plataforma. Este contenido puede incluir texto, imágenes, videos y enlaces, dependiendo de las capacidades de la plataforma.
@@ -342,7 +350,7 @@ Criterios de Aceptación
 ⦁	Notificaciones: Los usuarios deben recibir notificaciones sobre las interacciones con sus publicaciones (por ejemplo, comentarios, “me gusta”).
 	
 
-Identificador	HU019
+##  Identificador	HU019
 NOMBRE	Crear actualizaciones de estado o artículos.
 
 Descripción
@@ -359,7 +367,7 @@ Criterios de Aceptación
 ⦁	Notificaciones: Los usuarios deben recibir notificaciones sobre las interacciones con sus publicaciones (por ejemplo, comentarios, “me gusta”).
 	
 
-IDENTIFICADOR	HU020
+##  IDENTIFICADOR	HU020
 NOMBRE	publicar actualizaciones de estado o artículos.
 Descripción
 	El requerimiento de publicar actualizaciones de estado o artículos se refiere a la necesidad de una plataforma o sistema que permita a los usuarios compartir información relevante y actualizada. Esto puede incluir noticias, blogs, actualizaciones de proyectos, o cualquier otro tipo de contenido que mantenga a la audiencia informada y comprometida.
@@ -375,7 +383,7 @@ Criterios de Aceptación
 ⦁	Aprobación: Todo contenido debe pasar por un proceso de revisión y aprobación antes de ser publicado para asegurar que cumple con los estándares de calidad.
 	
 
-IDENTIFICADOR 	HU021
+##  IDENTIFICADOR 	HU021
 Nombre	Compartir contenido multimedia (imagen, videos, documentos).
 Descripción
 	El sistema permitirá a los usuarios compartir contenido multimedia, incluyendo imágenes, videos y documentos, a través de la plataforma. Los usuarios podrán subir archivos desde sus dispositivos y compartirlos con otros usuarios o grupos dentro de la aplicación.
@@ -401,7 +409,7 @@ La interfaz para subir y compartir contenido debe ser intuitiva y fácil de usar
 Debe haber una confirmación visual de que el archivo se ha subido y compartido correctamente.
 	
 
-IDENTIFICADOR 	HU022
+##  IDENTIFICADOR 	HU022
 Nombre	Implementar una funcionalidad de “me gusta” en publicaciones. 
 Descripción
 	El sistema permitirá a los usuarios indicar que les gusta una publicación mediante un botón de “me gusta”. Esta funcionalidad estará disponible en todas las publicaciones dentro de la plataforma, incluyendo textos, imágenes, videos y documentos compartidos.
@@ -426,7 +434,7 @@ Los “me gusta” deben almacenarse de manera eficiente en la base de datos par
 El sistema debe ser capaz de manejar un gran volumen de “me gusta” sin degradar el rendimiento.
 	
 
-IDENTIFICADOR 	HU023
+##  IDENTIFICADOR 	HU023
 Nombre	Implementar una funcionalidad de “comentarios” en publicaciones
 Descripción
 	El sistema permitirá a los usuarios agregar comentarios a las publicaciones dentro de la plataforma. Esta funcionalidad estará disponible para todas las publicaciones, incluyendo textos, imágenes, videos y documentos compartidos.
@@ -453,7 +461,7 @@ Los permisos de edición y eliminación deben estar restringidos al autor del co
 ⦁	El sistema debe ser capaz de manejar un gran volumen de comentarios sin degradar el rendimiento.
 	
 
-IDENTIFICADOR 	HU024
+##  IDENTIFICADOR 	HU024
 Nombre 	Búsqueda de Perfiles.
 Descripción
 	El sistema permitirá a los usuarios buscar perfiles de otros usuarios dentro de la plataforma. Esta funcionalidad incluirá la capacidad de buscar por nombre, ubicación, intereses y otros atributos relevantes del perfil. 
@@ -479,7 +487,7 @@ El sistema debe manejar errores tipográficos comunes y sugerir correcciones.
 ⦁	El sistema debe ser capaz de manejar un gran volumen de búsquedas sin degradar el rendimiento.
 	
 
-IDENTIFICADOR	HU028
+##  IDENTIFICADOR	HU028
 Nombre	Implementar un motor de búsqueda para que los usuarios puedan buscar ofertas de empleo.
 Descripción
 	El sistema permitirá a los usuarios buscar ofertas de empleo dentro de la plataforma. Esta funcionalidad incluirá la capacidad de buscar por diferentes criterios como título del trabajo, ubicación, tipo de empleo, y otros filtros relevantes.
@@ -505,7 +513,7 @@ El sistema debe ser capaz de manejar un gran volumen de búsquedas sin degradar 
 	
 
 
-IDENTIFICADOR	HU030
+##  IDENTIFICADOR	HU030
 Nombre	Permitir a las empresas publicar ofertas de empleo.
 Descripción
 	El sistema permitirá a las empresas crear y publicar ofertas de empleo en la plataforma. Las empresas podrán ingresar detalles sobre las vacantes, incluyendo título del puesto, descripción, requisitos, ubicación y tipo de empleo.
@@ -530,7 +538,7 @@ La funcionalidad de publicación debe ser rápida y eficiente, permitiendo a las
 El sistema debe ser capaz de manejar un gran volumen de ofertas de empleo sin degradar el rendimiento.
 	
 
-IDENTIFICADOR	HU031
+##  IDENTIFICADOR	HU031
 Nombre	Permitir a los usuarios postularse a las ofertas de empleo.
 Descripción
 	El sistema permitirá a los usuarios postularse a las ofertas de empleo publicadas en la plataforma. Los usuarios podrán enviar sus solicitudes directamente a través de la plataforma, adjuntando su currículum y otros documentos relevantes.
@@ -555,7 +563,7 @@ La funcionalidad de postulación debe ser rápida y eficiente, permitiendo a los
 El sistema debe ser capaz de manejar un gran volumen de postulaciones sin degradar el rendimiento.
 	
 
-IDENTIFICADOR	HU032
+## IDENTIFICADOR	HU032
 Nombre	Implementar una sección para que los usuarios puedan ver y gestionar sus postulaciones.
 Descripción
 	El sistema permitirá a los usuarios ver y gestionar sus postulaciones a ofertas de empleo directamente desde su perfil. Esta sección incluirá una lista de todas las postulaciones realizadas, con detalles sobre el estado de cada una (por ejemplo, en revisión, aceptada, rechazada).
@@ -580,9 +588,7 @@ La sección de gestión de postulaciones debe ser rápida y eficiente, permitien
 El sistema debe ser capaz de manejar un gran volumen de postulaciones sin degradar el rendimiento.
 	
 
-
-
-IDENTIFICADOR	HU034
+## IDENTIFICADOR	HU034
 Nombre	Implementar un sistema donde las empresas puedan comunicarse con sus candidatos o posibles empleados en tiempo real. 
 Descripción
 	El sistema permitirá a las empresas comunicarse en tiempo real con sus candidatos o posibles empleados a través de la plataforma. Esta funcionalidad incluirá chat en vivo, videollamadas y mensajes instantáneos, facilitando una comunicación directa y eficiente durante el proceso de selección.
@@ -610,34 +616,39 @@ La funcionalidad de comunicación debe ser rápida y eficiente, permitiendo inte
 El sistema debe ser capaz de manejar un gran volumen de comunicaciones simultáneas sin degradar el rendimiento.
 	
 
-⦁	4.2 mapa de historia de usuario 
+###	4.2 mapa de historia de usuario 
  
  
 
-⦁	5.  Otros requisitos no funcionales
-⦁	5.1 Objetivos de negocio
+#	5.  Otros requisitos no funcionales
+
+###	5.1 Objetivos de negocio
 Busca conectar a profesionales de todo el mundo, facilitar la búsqueda de empleo, y proporcionar una plataforma para compartir conocimientos y experiencias profesionales. Los objetivos de negocio incluyen aumentar la base de usuarios, mejorar la satisfacción del usuario y expandir las oportunidades de networking.
-⦁	5.2 restricciones de negocio
+
+###	5.2 restricciones de negocio
 Cumplir con regulaciones de privacidad y protección de datos. También enfrenta restricciones relacionadas con la monetización del contenido y la competencia con otras plataformas de redes sociales.
-⦁	5.3 restricciones tecnológicas
+###	5.3 restricciones tecnológicas
 Debe asegurarse de que su plataforma funcione de manera eficiente y segura en una variedad de dispositivos y navegadores. Esto incluye la optimización de su aplicación móvil y la capacidad de manejar grandes volúmenes de datos y tráfico de usuarios.
 
-⦁	5.4 requisitos significativos de arquitectura
+###	5.4 requisitos significativos de arquitectura
 ⦁	Escalabilidad
 ⦁	Rendimiento 
 ⦁	Seguridad 
 ⦁	Disponibilidad 
 ⦁	Usabilidad 
-⦁	5.5 escenarios de calidad 
+
+###	5.5 escenarios de calidad 
   
+![image](https://github.com/user-attachments/assets/f752ca5a-391c-417c-b7eb-9beeb86cd73f)
 
 
+![image](https://github.com/user-attachments/assets/aacda7dc-87c9-4134-b7fc-e195ddd538a2)
 
 
-
-⦁	5.6 árbol de utilidades 
+###	5.6 árbol de utilidades 
  
 
+![Captura de pantalla 2024-11-22 154348](https://github.com/user-attachments/assets/22321e01-7daa-44f0-b70e-db8f25a3b3ec)
 
 
 
