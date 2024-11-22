@@ -559,6 +559,10 @@ El sistema debe ser capaz de manejar un gran volumen de comunicaciones simultán
 
 # Mapa de historia de Usuario 
 
+## link mapa de historias de usuario
+
+https://lucid.app/lucidchart/3f522088-8d79-40e3-9c6d-c4227fcd5b59/edit?viewport_loc=-650%2C-1675%2C27750%2C12375%2CuKIi6zSvZGrz&invitationId=inv_80773ff5-fffc-4146-b35b-989a43e8f392
+
 ![mapa de historia de usuario](https://github.com/user-attachments/assets/232b59b6-9f76-412c-a1f4-217158393561)
 
 
