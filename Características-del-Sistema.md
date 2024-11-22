@@ -17,6 +17,18 @@ El propósito de este requerimiento es permitir que los usuarios creen cuentas p
 
 ![image](https://github.com/user-attachments/assets/0473b7f5-5651-4536-83ee-02b80bb6137f)
 
+# Revision 
+
+| Criterios de aceptación | Comentario | Realizado Por |
+|-------------------------|------------|---------------|
+| Completo                | x          | Yeraldin      |
+| Consistente             | x          | Yeraldin      |
+| Negociable              | ok         | Yeraldin      |
+| Valiosa                 | x          | Diery         |
+| Estimable               | x          | Diery         |
+| Pequeña                 | ok         | Diery         |
+| Comprobable             | x          | Yeraldin      |
+
 # HU002 REGISTRO DE EMPRESA 
 
 4.2.1 Descripción y Prioridad
@@ -35,6 +47,20 @@ El propósito de este requerimiento es permitir que las empresas creen cuentas e
 
 
 ![image](https://github.com/user-attachments/assets/1371142b-4449-4bc9-bbd6-41e8cc1eb445)
+
+# Revision 
+
+
+| Criterios de aceptación | Comentario | Realizado Por |
+|-------------------------|------------|---------------|
+| Completo                | x          | Yeraldin      |
+| Consistente             | x          | Diery         |
+| Negociable              | ok         | Yeraldin      |
+| Valiosa                 | x          | Diery         |
+| Estimable               | x          | Yeraldin      |
+| Pequeña                 | ok         | Diery         |
+| Comprobable             | x          | Yeraldin      |
+
 
 # HU004 Iniciar sección a usuarios ya registrados.
 
@@ -58,7 +84,18 @@ El propósito de este requerimiento es proporcionar a los usuarios registrados u
 
 ![image](https://github.com/user-attachments/assets/3ef2eaae-afc1-4a45-93e3-df35b0d30cca)
 
+# Revision 
 
+
+| Criterios de aceptación | Comentario | Realizado Por |
+|-------------------------|------------|---------------|
+| Completo                | x          | Yeraldin      |
+| Consistente             | x          | Diery         |
+| Negociable              | ok         | Yeraldin      |
+| Valiosa                 | x          | Diery         |
+| Estimable               | x          | Yeraldin      |
+| Pequeña                 | ok         | Diery         |
+| Comprobable             | x          | Yeraldin      |
 
 
 # IDENTIFICADOR HU005
@@ -85,6 +122,17 @@ Confirmación de Restablecimiento: Una vez que la contraseña ha sido restableci
 
 Seguridad: Todos los datos y enlaces deben ser transmitidos y almacenados de manera segura, utilizando técnicas de cifrado adecuadas
 
+# Revision 
+
+| Criterios de aceptación | Comentario | Realizado Por |
+|-------------------------|------------|---------------|
+| Completo                | x          | Yeraldin      |
+| Consistente             | x          | Diery         |
+| Negociable              | ok         | Yeraldin      |
+| Valiosa                 | x          | Diery         |
+| Estimable               | x          | Yeraldin      |
+| Pequeña                 | ok         | Diery         |
+| Comprobable             | x          | Yeraldin      |
 
 # Identificador  HU006
 Nombre Crear perfil de usuario profesional que incluya información personal.
@@ -107,6 +155,18 @@ Visualización del Perfil: El perfil debe ser visualizable tanto por el usuario 
 
 Interfaz de Usuario: La interfaz debe ser intuitiva y fácil de usar, permitiendo a los usuarios navegar y actualizar su perfil sin dificultades
 
+# Revision 
+
+
+| Criterios de aceptación | Comentario | Realizado Por |
+|-------------------------|------------|---------------|
+| Completo                | x          | Yeraldin      |
+| Consistente             | x          | Diery         |
+| Negociable              | ok         | Yeraldin      |
+| Valiosa                 | x          | Diery         |
+| Estimable               | x          | Yeraldin      |
+| Pequeña                 | ok         | Diery         |
+| Comprobable             | x          | Yeraldin      |
 
 
 # Identificador Hu007
@@ -132,6 +192,18 @@ Seguridad: Los datos deben ser transmitidos y almacenados de manera segura, util
 
 Interfaz de Usuario: La interfaz debe ser intuitiva y fácil de usar, permitiendo a los usuarios editar su perfil sin dificultades
 
+# Revision 
+
+
+| Criterios de aceptación | Comentario | Realizado Por |
+|-------------------------|------------|---------------|
+| Completo                | x          | Yeraldin      |
+| Consistente             | x          | Diery         |
+| Negociable              | ok         | Yeraldin      |
+| Valiosa                 | x          | Diery         |
+| Estimable               | x          | Yeraldin      |
+| Pequeña                 | ok         | Diery         |
+| Comprobable             | x          | Yeraldin      |
 
 # Identificador HU008
 
@@ -159,7 +231,18 @@ Almacenamiento Seguro: Las imágenes deben ser almacenadas de manera segura, uti
 Actualización de Perfil: Una vez subida, la imagen debe ser visible en el perfil del usuario y en otras áreas relevantes de la plataforma.
 Interfaz de Usuario: La interfaz debe ser intuitiva y fácil de usar, permitiendo a los usuarios subir y cambiar su foto de perfil sin dificultades.
 
+# Revision 
 
+
+| Criterios de aceptación | Comentario | Realizado Por |
+|-------------------------|------------|---------------|
+| Completo                | x          | Yeraldin      |
+| Consistente             | x          | Diery         |
+| Negociable              | ok         | Yeraldin      |
+| Valiosa                 | x          | Diery         |
+| Estimable               | x          | Yeraldin      |
+| Pequeña                 | ok         | Diery         |
+| Comprobable             | x          | Yeraldin      |
 
 
 
@@ -188,6 +271,19 @@ Almacenamiento Seguro: Los banners deben ser almacenados de manera segura, utili
 Interfaz de Usuario: La interfaz debe ser intuitiva y fácil de usar, permitiendo a los usuarios crear y modificar sus banners sin dificultades
 
 
+# Revision 
+
+
+| Criterios de aceptación | Comentario | Realizado Por |
+|-------------------------|------------|---------------|
+| Completo                | x          | Yeraldin      |
+| Consistente             | x          | Diery         |
+| Negociable              | ok         | Yeraldin      |
+| Valiosa                 | x          | Diery         |
+| Estimable               | x          | Yeraldin      |
+| Pequeña                 | ok         | Diery         |
+| Comprobable             | x          | Yeraldin      |
+
 # Identificador HU017
 Nombre Permite hacer Publicaciones.
 
@@ -213,6 +309,18 @@ Seguridad y Privacidad: Las publicaciones deben ser almacenadas de manera segura
 
 Notificaciones: Los usuarios deben recibir notificaciones sobre las interacciones con sus publicaciones (por ejemplo, comentarios, “me gusta”).
 
+# Revision 
+
+
+| Criterios de aceptación | Comentario | Realizado Por |
+|-------------------------|------------|---------------|
+| Completo                | x          | Yeraldin      |
+| Consistente             | x          | Diery         |
+| Negociable              | ok         | Yeraldin      |
+| Valiosa                 | x          | Diery         |
+| Estimable               | x          | Yeraldin      |
+| Pequeña                 | ok         | Diery         |
+| Comprobable             | x          | Yeraldin      |
 
 # Identificador HU019
 NOMBRE Crear actualizaciones de estado o artículos.
@@ -240,6 +348,18 @@ Seguridad y Privacidad: Las publicaciones deben ser almacenadas de manera segura
 
 Notificaciones: Los usuarios deben recibir notificaciones sobre las interacciones con sus publicaciones (por ejemplo, comentarios, “me gusta”).
 
+# Revision 
+
+
+| Criterios de aceptación | Comentario | Realizado Por |
+|-------------------------|------------|---------------|
+| Completo                | x          | Yeraldin      |
+| Consistente             | x          | Diery         |
+| Negociable              | ok         | Yeraldin      |
+| Valiosa                 | x          | Diery         |
+| Estimable               | x          | Yeraldin      |
+| Pequeña                 | ok         | Diery         |
+| Comprobable             | x          | Yeraldin      |
 
 # IDENTIFICADOR HU020
 NOMBRE publicar actualizaciones de estado o artículos.
@@ -264,6 +384,18 @@ Frecuencia de Publicación: Debe establecerse una frecuencia de publicación par
 
 Aprobación: Todo contenido debe pasar por un proceso de revisión y aprobación antes de ser publicado para asegurar que cumple con los estándares de calidad.
 
+# Revision 
+
+
+| Criterios de aceptación | Comentario | Realizado Por |
+|-------------------------|------------|---------------|
+| Completo                | x          | Yeraldin      |
+| Consistente             | x          | Diery         |
+| Negociable              | ok         | Yeraldin      |
+| Valiosa                 | x          | Diery         |
+| Estimable               | x          | Yeraldin      |
+| Pequeña                 | ok         | Diery         |
+| Comprobable             | x          | Yeraldin      |
 
 # IDENTIFICADOR HU021
 Nombre Compartir contenido multimedia (imagen, videos, documentos).
@@ -298,6 +430,18 @@ Interfaz de Usuario:
 La interfaz para subir y compartir contenido debe ser intuitiva y fácil de usar.
 Debe haber una confirmación visual de que el archivo se ha subido y compartido correctamente.
 
+# Revision 
+
+
+| Criterios de aceptación | Comentario | Realizado Por |
+|-------------------------|------------|---------------|
+| Completo                | x          | Yeraldin      |
+| Consistente             | x          | Diery         |
+| Negociable              | ok         | Yeraldin      |
+| Valiosa                 | x          | Diery         |
+| Estimable               | x          | Yeraldin      |
+| Pequeña                 | ok         | Diery         |
+| Comprobable             | x          | Yeraldin      |
 
 #  IDENTIFICADOR HU022
 Nombre Implementar una funcionalidad de “me gusta” en publicaciones. 
@@ -329,6 +473,19 @@ Los usuarios no deben poder dar “me gusta” más de una vez a la misma public
 Almacenamiento y Rendimiento:
 Los “me gusta” deben almacenarse de manera eficiente en la base de datos para minimizar el impacto en el rendimiento.
 El sistema debe ser capaz de manejar un gran volumen de “me gusta” sin degradar el rendimiento.
+
+# Revision 
+
+
+| Criterios de aceptación | Comentario | Realizado Por |
+|-------------------------|------------|---------------|
+| Completo                | x          | Yeraldin      |
+| Consistente             | x          | Diery         |
+| Negociable              | ok         | Yeraldin      |
+| Valiosa                 | x          | Diery         |
+| Estimable               | x          | Yeraldin      |
+| Pequeña                 | ok         | Diery         |
+| Comprobable             | x          | Yeraldin      |
 
 # IDENTIFICADOR HU023
 Nombre Implementar una funcionalidad de “comentarios” en publicaciones
@@ -364,6 +521,19 @@ Almacenamiento y Rendimiento:
 Los comentarios deben almacenarse de manera eficiente en la base de datos para minimizar el impacto en el rendimiento.
 El sistema debe ser capaz de manejar un gran volumen de comentarios sin degradar el rendimiento.
 
+# Revision 
+
+
+| Criterios de aceptación | Comentario | Realizado Por |
+|-------------------------|------------|---------------|
+| Completo                | x          | Yeraldin      |
+| Consistente             | x          | Diery         |
+| Negociable              | ok         | Yeraldin      |
+| Valiosa                 | x          | Diery         |
+| Estimable               | x          | Yeraldin      |
+| Pequeña                 | ok         | Diery         |
+| Comprobable             | x          | Yeraldin      |
+
 # IDENTIFICADOR HU024
 Nombre Búsqueda de Perfiles.
 
@@ -394,6 +564,19 @@ Los usuarios deben tener la opción de configurar la visibilidad de su perfil en
 Rendimiento:
 La funcionalidad de búsqueda debe ser rápida y eficiente, proporcionando resultados en un tiempo razonable.
 El sistema debe ser capaz de manejar un gran volumen de búsquedas sin degradar el rendimiento.
+
+# Revision 
+
+
+| Criterios de aceptación | Comentario | Realizado Por |
+|-------------------------|------------|---------------|
+| Completo                | x          | Yeraldin      |
+| Consistente             | x          | Diery         |
+| Negociable              | ok         | Yeraldin      |
+| Valiosa                 | x          | Diery         |
+| Estimable               | x          | Yeraldin      |
+| Pequeña                 | ok         | Diery         |
+| Comprobable             | x          | Yeraldin      |
 
 # IDENTIFICADOR HU028
 Nombre Implementar un motor de búsqueda para que los usuarios puedan buscar ofertas de empleo.
@@ -427,6 +610,20 @@ Rendimiento:
 La funcionalidad de búsqueda debe ser rápida y eficiente, proporcionando resultados en un tiempo razonable.
 El sistema debe ser capaz de manejar un gran volumen de búsquedas sin degradar el rendimiento.
 
+
+# Revision 
+
+
+| Criterios de aceptación | Comentario | Realizado Por |
+|-------------------------|------------|---------------|
+| Completo                | x          | Yeraldin      |
+| Consistente             | x          | Diery         |
+| Negociable              | ok         | Yeraldin      |
+| Valiosa                 | x          | Diery         |
+| Estimable               | x          | Yeraldin      |
+| Pequeña                 | ok         | Diery         |
+| Comprobable             | x          | Yeraldin      |
+
 # IDENTIFICADOR HU030
 Nombre Permitir a las empresas publicar ofertas de empleo.
 
@@ -459,6 +656,20 @@ Debe haber un sistema de moderación para revisar y aprobar las ofertas de emple
 Rendimiento:
 La funcionalidad de publicación debe ser rápida y eficiente, permitiendo a las empresas publicar ofertas sin demoras significativas.
 El sistema debe ser capaz de manejar un gran volumen de ofertas de empleo sin degradar el rendimiento.
+
+
+# Revision 
+
+
+| Criterios de aceptación | Comentario | Realizado Por |
+|-------------------------|------------|---------------|
+| Completo                | x          | Yeraldin      |
+| Consistente             | x          | Diery         |
+| Negociable              | ok         | Yeraldin      |
+| Valiosa                 | x          | Diery         |
+| Estimable               | x          | Yeraldin      |
+| Pequeña                 | ok         | Diery         |
+| Comprobable             | x          | Yeraldin      |
 
 # DENTIFICADOR HU031
 Nombre Permitir a los usuarios postularse a las ofertas de empleo.
@@ -522,6 +733,20 @@ Rendimiento:
 La sección de gestión de postulaciones debe ser rápida y eficiente, permitiendo a los usuarios ver y actualizar sus postulaciones sin demoras significativas.
 El sistema debe ser capaz de manejar un gran volumen de postulaciones sin degradar el rendimiento.
 
+
+# Revision 
+
+
+| Criterios de aceptación | Comentario | Realizado Por |
+|-------------------------|------------|---------------|
+| Completo                | x          | Yeraldin      |
+| Consistente             | x          | Diery         |
+| Negociable              | ok         | Yeraldin      |
+| Valiosa                 | x          | Diery         |
+| Estimable               | x          | Yeraldin      |
+| Pequeña                 | ok         | Diery         |
+| Comprobable             | x          | Yeraldin      |
+
 # IDENTIFICADOR HU034
 Nombre Implementar un sistema donde las empresas puedan comunicarse con sus candidatos o posibles empleados en tiempo real. 
 
@@ -566,18 +791,7 @@ https://lucid.app/lucidchart/3f522088-8d79-40e3-9c6d-c4227fcd5b59/edit?viewport_
 ![mapa de historia de usuario](https://github.com/user-attachments/assets/232b59b6-9f76-412c-a1f4-217158393561)
 
 
-# Revision 
 
-
-| Criterios de aceptación | Comentario | Realizado Por |
-|-------------------------|------------|---------------|
-| Completo                | x          | Yeraldin      |
-| Consistente             | x          | Diery         |
-| Negociable              | ok         | Yeraldin      |
-| Valiosa                 | x          | Diery         |
-| Estimable               | x          | Yeraldin      |
-| Pequeña                 | ok         | Diery         |
-| Comprobable             | x          | Yeraldin      |
 
 
 
