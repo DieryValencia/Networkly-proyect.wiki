@@ -63,17 +63,26 @@ El propósito de este requerimiento es proporcionar a los usuarios registrados u
 
 # IDENTIFICADOR HU005
 Nombre Recuperación de contraseña.
+
 Descripción
+
 El requerimiento de recuperación de contraseña permite a los usuarios restablecer su contraseña en caso de que la hayan olvidado. Este proceso generalmente implica la verificación de la identidad del usuario a través de su correo electrónico registrado.
-Propósito
+
+## Propósito
 El propósito de este requerimiento es proporcionar a los usuarios un método seguro y eficiente para recuperar el acceso a sus cuentas sin necesidad de intervención manual por parte del soporte técnico. Esto mejora la experiencia del usuario y reduce la carga de trabajo del equipo de soporte.
-Criterios de Aceptación
+
+## Criterios de Aceptación
+
 Formulario de Recuperación: El formulario debe incluir un campo para que el usuario ingrese su correo electrónico registrado.
 Envío de Enlace de Restablecimiento: El sistema debe enviar un enlace de restablecimiento de contraseña al correo electrónico proporcionado, si coincide con un usuario registrado.
+
 Verificación de Identidad: El enlace de restablecimiento debe ser único y tener una validez limitada en el tiempo para garantizar la seguridad.
 Formulario de Nueva Contraseña: Al hacer clic en el enlace, el usuario debe ser redirigido a un formulario donde pueda ingresar y confirmar una nueva contraseña.
+
 Validación de Nueva Contraseña: La nueva contraseña debe cumplir con los requisitos de seguridad establecidos (por ejemplo, longitud mínima, inclusión de caracteres especiales).
+
 Confirmación de Restablecimiento: Una vez que la contraseña ha sido restablecida, el usuario debe recibir una confirmación de que el proceso se ha completado con éxito.
+
 Seguridad: Todos los datos y enlaces deben ser transmitidos y almacenados de manera segura, utilizando técnicas de cifrado adecuadas
 
 
