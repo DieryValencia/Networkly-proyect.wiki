@@ -557,4 +557,8 @@ La funcionalidad de comunicación debe ser rápida y eficiente, permitiendo inte
 El sistema debe ser capaz de manejar un gran volumen de comunicaciones simultáneas sin degradar el rendimiento.
 
 
+# Mapa de historia de Usuario 
+
+![mapa de historia de usuario](https://github.com/user-attachments/assets/232b59b6-9f76-412c-a1f4-217158393561)
+
 
