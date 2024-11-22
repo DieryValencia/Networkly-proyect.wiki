@@ -21,8 +21,8 @@ El propósito de este requerimiento es permitir que los usuarios creen cuentas p
 
 | Criterios de aceptación | Comentario | Realizado Por |
 |-------------------------|------------|---------------|
-| Completo                | x          | Yeraldin      |
-| Consistente             | x          | Yeraldin      |
+| Completo                | x          | Diery         |
+| Consistente             | ok          | Yeraldin      |
 | Negociable              | ok         | Yeraldin      |
 | Valiosa                 | x          | Diery         |
 | Estimable               | x          | Diery         |
@@ -59,7 +59,7 @@ El propósito de este requerimiento es permitir que las empresas creen cuentas e
 | Valiosa                 | x          | Diery         |
 | Estimable               | x          | Yeraldin      |
 | Pequeña                 | ok         | Diery         |
-| Comprobable             | x          | Yeraldin      |
+| Comprobable             | ok          | Diery       |
 
 
 # HU004 Iniciar sección a usuarios ya registrados.
@@ -92,7 +92,7 @@ El propósito de este requerimiento es proporcionar a los usuarios registrados u
 | Completo                | x          | Yeraldin      |
 | Consistente             | x          | Diery         |
 | Negociable              | ok         | Yeraldin      |
-| Valiosa                 | x          | Diery         |
+| Valiosa                 | ok          | Diery         |
 | Estimable               | x          | Yeraldin      |
 | Pequeña                 | ok         | Diery         |
 | Comprobable             | x          | Yeraldin      |
@@ -126,11 +126,11 @@ Seguridad: Todos los datos y enlaces deben ser transmitidos y almacenados de man
 
 | Criterios de aceptación | Comentario | Realizado Por |
 |-------------------------|------------|---------------|
-| Completo                | x          | Yeraldin      |
+| Completo                | ok          | Yeraldin      |
 | Consistente             | x          | Diery         |
 | Negociable              | ok         | Yeraldin      |
 | Valiosa                 | x          | Diery         |
-| Estimable               | x          | Yeraldin      |
+| Estimable               | ok          | Yeraldin      |
 | Pequeña                 | ok         | Diery         |
 | Comprobable             | x          | Yeraldin      |
 
