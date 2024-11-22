@@ -61,7 +61,7 @@ El propósito de este requerimiento es proporcionar a los usuarios registrados u
 
 
 
-IDENTIFICADOR HU005
+# IDENTIFICADOR HU005
 Nombre Recuperación de contraseña.
 Descripción
 El requerimiento de recuperación de contraseña permite a los usuarios restablecer su contraseña en caso de que la hayan olvidado. Este proceso generalmente implica la verificación de la identidad del usuario a través de su correo electrónico registrado.
@@ -77,12 +77,7 @@ Confirmación de Restablecimiento: Una vez que la contraseña ha sido restableci
 Seguridad: Todos los datos y enlaces deben ser transmitidos y almacenados de manera segura, utilizando técnicas de cifrado adecuadas
 
 
-
-
-
-
-
-Identificador  HU006
+# Identificador  HU006
 Nombre Crear perfil de usuario profesional que incluya información personal.
 Descripción
 El requerimiento de crear un perfil de usuario profesional implica la implementación de un sistema que permita a los usuarios registrar y gestionar un perfil profesional en la plataforma. Este perfil debe incluir información personal relevante como nombre, dirección, experiencia laboral, habilidades, y cualquier otra información que sea pertinente para el contexto profesional.
@@ -98,11 +93,7 @@ Interfaz de Usuario: La interfaz debe ser intuitiva y fácil de usar, permitiend
 
 
 
-
-
-
-
-Identificador Hu007
+# Identificador Hu007
 Nombre Editar perfil.
 Descripción
 El requerimiento de editar perfil permite a los usuarios modificar la información de su perfil personal o profesional en la plataforma. Esto incluye actualizar datos como nombre, dirección, experiencia laboral, habilidades, foto de perfil, y cualquier otra información relevante.
@@ -117,12 +108,7 @@ Seguridad: Los datos deben ser transmitidos y almacenados de manera segura, util
 Interfaz de Usuario: La interfaz debe ser intuitiva y fácil de usar, permitiendo a los usuarios editar su perfil sin dificultades
 
 
-
-
-
-
-
-Identificador HU008
+#Identificador HU008
 Nombre Permitir cargue de una foto de perfil.
 Descripción
 El requerimiento de permitir el cargue de una foto de perfil implica la implementación de una funcionalidad que permita a los usuarios subir una imagen que se utilizará como su foto de perfil en la plataforma. Esta imagen debe ser visible en su perfil y en otras áreas relevantes de la plataforma.
@@ -142,7 +128,7 @@ Interfaz de Usuario: La interfaz debe ser intuitiva y fácil de usar, permitiend
 
 
 
-Identificador HU009
+# Identificador HU009
 Nombre Permite hacer un banner personalizado.
 Descripción
 El requerimiento de permitir la creación de un banner personalizado implica la implementación de una funcionalidad que permita a los usuarios diseñar y subir banners personalizados en la plataforma. Estos banners pueden ser utilizados para promociones, anuncios o personalización de perfiles.
@@ -158,11 +144,7 @@ Almacenamiento Seguro: Los banners deben ser almacenados de manera segura, utili
 Interfaz de Usuario: La interfaz debe ser intuitiva y fácil de usar, permitiendo a los usuarios crear y modificar sus banners sin dificultades
 
 
-
-
-
-
-Identificador HU017
+#Identificador HU017
 Nombre Permite hacer Publicaciones.
 Descripción
 El requerimiento de permitir hacer publicaciones implica la implementación de una funcionalidad que permita a los usuarios crear y compartir contenido en la plataforma. Este contenido puede incluir texto, imágenes, videos y enlaces, dependiendo de las capacidades de la plataforma.
@@ -178,12 +160,7 @@ Seguridad y Privacidad: Las publicaciones deben ser almacenadas de manera segura
 Notificaciones: Los usuarios deben recibir notificaciones sobre las interacciones con sus publicaciones (por ejemplo, comentarios, “me gusta”).
 
 
-
-
-
-
-
-Identificador HU019
+# Identificador HU019
 NOMBRE Crear actualizaciones de estado o artículos.
 Descripción
 El requerimiento de crear actualizaciones de estado o artículos implica la implementación de una funcionalidad que permita a los usuarios publicar contenido en la plataforma. Este contenido puede ser en forma de breves actualizaciones de estado o artículos más largos y detallados.
@@ -199,11 +176,7 @@ Seguridad y Privacidad: Las publicaciones deben ser almacenadas de manera segura
 Notificaciones: Los usuarios deben recibir notificaciones sobre las interacciones con sus publicaciones (por ejemplo, comentarios, “me gusta”).
 
 
-
-
-
-
-IDENTIFICADOR HU020
+# IDENTIFICADOR HU020
 NOMBRE publicar actualizaciones de estado o artículos.
 Descripción
 El requerimiento de publicar actualizaciones de estado o artículos se refiere a la necesidad de una plataforma o sistema que permita a los usuarios compartir información relevante y actualizada. Esto puede incluir noticias, blogs, actualizaciones de proyectos, o cualquier otro tipo de contenido que mantenga a la audiencia informada y comprometida.
@@ -219,12 +192,7 @@ Frecuencia de Publicación: Debe establecerse una frecuencia de publicación par
 Aprobación: Todo contenido debe pasar por un proceso de revisión y aprobación antes de ser publicado para asegurar que cumple con los estándares de calidad.
 
 
-
-
-
-
-
-IDENTIFICADOR HU021
+# IDENTIFICADOR HU021
 Nombre Compartir contenido multimedia (imagen, videos, documentos).
 Descripción
 El sistema permitirá a los usuarios compartir contenido multimedia, incluyendo imágenes, videos y documentos, a través de la plataforma. Los usuarios podrán subir archivos desde sus dispositivos y compartirlos con otros usuarios o grupos dentro de la aplicación.
@@ -248,7 +216,9 @@ Los permisos de acceso deben ser configurables, permitiendo al usuario definir q
 Interfaz de Usuario:
 La interfaz para subir y compartir contenido debe ser intuitiva y fácil de usar.
 Debe haber una confirmación visual de que el archivo se ha subido y compartido correctamente.
-IDENTIFICADOR HU022
+
+
+#IDENTIFICADOR HU022
 Nombre Implementar una funcionalidad de “me gusta” en publicaciones. 
 Descripción
 El sistema permitirá a los usuarios indicar que les gusta una publicación mediante un botón de “me gusta”. Esta funcionalidad estará disponible en todas las publicaciones dentro de la plataforma, incluyendo textos, imágenes, videos y documentos compartidos.
@@ -297,7 +267,7 @@ Almacenamiento y Rendimiento:
 Los comentarios deben almacenarse de manera eficiente en la base de datos para minimizar el impacto en el rendimiento.
 El sistema debe ser capaz de manejar un gran volumen de comentarios sin degradar el rendimiento.
 
-IDENTIFICADOR HU024
+# IDENTIFICADOR HU024
 Nombre Búsqueda de Perfiles.
 Descripción
 El sistema permitirá a los usuarios buscar perfiles de otros usuarios dentro de la plataforma. Esta funcionalidad incluirá la capacidad de buscar por nombre, ubicación, intereses y otros atributos relevantes del perfil.
@@ -322,7 +292,7 @@ Rendimiento:
 La funcionalidad de búsqueda debe ser rápida y eficiente, proporcionando resultados en un tiempo razonable.
 El sistema debe ser capaz de manejar un gran volumen de búsquedas sin degradar el rendimiento.
 
-IDENTIFICADOR HU028
+# IDENTIFICADOR HU028
 Nombre Implementar un motor de búsqueda para que los usuarios puedan buscar ofertas de empleo.
 Descripción
 El sistema permitirá a los usuarios buscar ofertas de empleo dentro de la plataforma. Esta funcionalidad incluirá la capacidad de buscar por diferentes criterios como título del trabajo, ubicación, tipo de empleo, y otros filtros relevantes.
@@ -346,7 +316,7 @@ Rendimiento:
 La funcionalidad de búsqueda debe ser rápida y eficiente, proporcionando resultados en un tiempo razonable.
 El sistema debe ser capaz de manejar un gran volumen de búsquedas sin degradar el rendimiento.
 
- IDENTIFICADOR HU030
+# IDENTIFICADOR HU030
 Nombre Permitir a las empresas publicar ofertas de empleo.
 Descripción
 El sistema permitirá a las empresas crear y publicar ofertas de empleo en la plataforma. Las empresas podrán ingresar detalles sobre las vacantes, incluyendo título del puesto, descripción, requisitos, ubicación y tipo de empleo.
@@ -370,7 +340,7 @@ Rendimiento:
 La funcionalidad de publicación debe ser rápida y eficiente, permitiendo a las empresas publicar ofertas sin demoras significativas.
 El sistema debe ser capaz de manejar un gran volumen de ofertas de empleo sin degradar el rendimiento.
 
-IDENTIFICADOR HU031
+# DENTIFICADOR HU031
 Nombre Permitir a los usuarios postularse a las ofertas de empleo.
 Descripción
 El sistema permitirá a los usuarios postularse a las ofertas de empleo publicadas en la plataforma. Los usuarios podrán enviar sus solicitudes directamente a través de la plataforma, adjuntando su currículum y otros documentos relevantes.
@@ -394,7 +364,7 @@ Rendimiento:
 La funcionalidad de postulación debe ser rápida y eficiente, permitiendo a los usuarios enviar sus solicitudes sin demoras significativas.
 El sistema debe ser capaz de manejar un gran volumen de postulaciones sin degradar el rendimiento.
 
-IDENTIFICADOR HU032
+# IDENTIFICADOR HU032
 Nombre Implementar una sección para que los usuarios puedan ver y gestionar sus postulaciones.
 Descripción
 El sistema permitirá a los usuarios ver y gestionar sus postulaciones a ofertas de empleo directamente desde su perfil. Esta sección incluirá una lista de todas las postulaciones realizadas, con detalles sobre el estado de cada una (por ejemplo, en revisión, aceptada, rechazada).
